@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food & Beverages - Alappuzha</title>
+
+<style>
+
+/* BODY */
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+}
+
+/* HEADER */
+header{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* NAVBAR */
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff7043;
+}
+
+/* CARDS */
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:260px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px 0 5px;
+}
+
+.rating{
+color:orange;
+font-weight:bold;
+}
+
+.location{
+color:#555;
+}
+
+.extra{
+font-size:13px;
+color:#777;
+margin-bottom:10px;
+}
+
+/* MAP */
+.map{
+text-align:center;
+padding:30px;
+background:white;
+}
+
+.map img{
+width:80%;
+border-radius:10px;
+margin-top:15px;
+}
+
+/* FOOTER */
+footer{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Food & Beverages</h1>
+<p>Explore restaurants in Alappuzha (Budget & Popular)</p>
+</header>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="accomodation.html">Accomodation</a>
+<a href="hospital.html">Hospitals</a>
+<a href="entertainment.html">Entertainment</a>
+<a href="bank.html">Banks/ATMs</a>
+<a href="tourist.html">Tourist</a>
+</nav>
+
+<div class="container">
+
+<!-- Popular Restaurants -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5">
+<a href="thaff.html"><h3>Thaff Restaurant</h3></a>
+<p class="rating">⭐ 4.5</p>
+<p class="location">📍 Alappuzha Town</p>
+<p class="extra">Multi-cuisine • ₹200-400 • 10AM - 10PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+<a href="halais.html"><h3>Halais Restaurant</h3></a>
+<p class="rating">⭐ 4.4</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">Kerala & Arabian • ₹200-350 • 11AM - 11PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<a href="cassia.html"><h3>Cassia Restaurant</h3></a>
+<p class="rating">⭐ 4.3</p>
+<p class="location">📍 YMCA Road</p>
+<p class="extra">Veg & Non-veg • ₹150-300 • 9AM - 9PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<a href="Avacado garden.html"><h3>Avocado Garden</h3></a>
+<p class="rating">⭐ 4.6</p>
+<p class="location">📍 Finishing Point</p>
+<p class="extra">Healthy Food • ₹200-400 • 10AM - 8PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352">
+<a href="dreamers.html"><h3>Dreamers Cafe</h3></a>
+<p class="rating">⭐ 4.5</p>
+<p class="location">📍 Beach Area</p>
+<p class="extra">Cafe • ₹150-300 • 9AM - 10PM</p>
+</div>
+
+<!-- Budget Friendly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<a href="indian coffee.html"><h3>Indian Coffee House</h3></a>
+<p class="rating">⭐ 4.2</p>
+<p class="location">📍 Beach Road</p>
+<p class="extra">Meals • ₹100-200 • 7AM - 9PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<a href="yuvraj.html"><h3>Hotel Yuvaraj</h3></a>
+<p class="rating">⭐ 4.1</p>
+<p class="location">📍 Town Area</p>
+<p class="extra">South Indian • ₹80-150 • 7AM - 10PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+<a href="kerala cafe.html"><h3>Kerala Cafe</h3></a>
+<p class="rating">⭐ 4.3</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">Meals • ₹120-200 • 8AM - 9PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+<a href="kerala cafe.html"><h3>Hot Kitchen</h3></a>
+<p class="rating">⭐ 4.2</p>
+<p class="location">📍 Collectorate Road</p>
+<p class="extra">Fast Food • ₹100-250 • 11AM - 11PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<a href="pizza corner.html"><h3>Pizza Corner</h3></a>
+<p class="rating">⭐ 4.0</p>
+<p class="location">📍 Town Center</p>
+<p class="extra">Snacks • ₹120-250 • 11AM - 10PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+<a href="annaporna.html"><h3>Annapoorna Veg</h3></a>
+<p class="rating">⭐ 4.3</p>
+<p class="location">📍 Bus Stand</p>
+<p class="extra">Veg Meals • ₹80-150 • 7AM - 9PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352">
+<a href="street bite.html"><h3>Street Bites Cafe</h3></a>
+<p class="rating">⭐ 4.1</p>
+<p class="location">📍 Beach Side</p>
+<p class="extra">Snacks • ₹50-150 • 9AM - 10PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+<a href="marari local.html"><h3>Marari Local Eatery</h3></a>
+<p class="rating">⭐ 4.4</p>
+<p class="location">📍 Marari Area</p>
+<p class="extra">Local Food • ₹100-200 • 8AM - 8PM</p>
+</div>
+
+<!-- NEW 2 RESTAURANTS -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600891964092-4316c288032e">
+<a href="city food.html"><h3>City Food Court</h3></a>
+<p class="rating">⭐ 4.1</p>
+<p class="location">📍 Railway Station</p>
+<p class="extra">Budget Meals • ₹80-150 • 8AM - 10PM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9">
+<a href="friends.html"><h3>Friends Cafe</h3></a>
+<p class="rating">⭐ 4.2</p>
+<p class="location">📍 Mullakkal Street</p>
+<p class="extra">Snacks & Tea • ₹50-120 • 9AM - 9PM</p>
+</div>
+
+</div>
+
+<div class="map">
+<h2>Restaurant Locations</h2>
+<img src="https://maps.googleapis.com/maps/api/staticmap?center=Alappuzha&zoom=13&size=1000x300">
+</div>
+
+<footer>
+<p>© 2026 Alappuzha City Guide | Food & Beverages</p>
+</footer>
+
+</body>
+</html>

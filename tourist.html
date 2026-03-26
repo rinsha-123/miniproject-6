@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tourist Places - Alappuzha</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+}
+
+header{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff7043;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:260px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px 0 5px;
+}
+
+.type{
+color:#007bff;
+font-weight:bold;
+}
+
+.location{
+color:#555;
+}
+
+.extra{
+font-size:13px;
+color:#777;
+margin-bottom:10px;
+}
+
+.map{
+text-align:center;
+padding:30px;
+background:white;
+}
+
+.map iframe{
+width:80%;
+height:350px;
+border:none;
+border-radius:10px;
+}
+
+footer{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Tourist Places</h1>
+<p>Explore famous destinations in Alappuzha</p>
+</header>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="food.html">Food</a>
+<a href="accomodation.html">Accomodation</a>
+<a href="hospital.html">Hospital</a>
+<a href="entertainment.html">Entertainment</a>
+<a href="bank.html">Bank/ATMs</a>
+</nav>
+
+<div class="container">
+
+<!-- 15 Tourist Places -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&h=200&fit=crop">
+<h3>Alappuzha Beach</h3>
+<p class="type">Beach</p>
+<p class="location">📍 Beach Road</p>
+<p class="extra">Sunset View</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=300&h=200&fit=crop">
+<h3>Backwaters</h3>
+<p class="type">Nature</p>
+<p class="location">📍 Alappuzha</p>
+<p class="extra">Houseboat Ride</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=300&h=200&fit=crop">
+<h3>Punnamada Lake</h3>
+<p class="type">Lake</p>
+<p class="location">📍 Punnamada</p>
+<p class="extra">Boat Race</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=300&h=200&fit=crop">
+<h3>Vijaya Beach Park</h3>
+<p class="type">Park</p>
+<p class="location">📍 Beach Area</p>
+<p class="extra">Family Spot</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?w=300&h=200&fit=crop">
+<h3>Pathiramanal Island</h3>
+<p class="type">Island</p>
+<p class="location">📍 Vembanad Lake</p>
+<p class="extra">Bird Watching</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=300&h=200&fit=crop">
+<h3>Sea View Park</h3>
+<p class="type">Park</p>
+<p class="location">📍 Beach Road</p>
+<p class="extra">Kids Area</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=300&h=200&fit=crop">
+<h3>Krishnapuram Palace</h3>
+<p class="type">Historical</p>
+<p class="location">📍 Kayamkulam</p>
+<p class="extra">Museum</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=300&h=200&fit=crop">
+<h3>Ambalappuzha Temple</h3>
+<p class="type">Temple</p>
+<p class="location">📍 Ambalappuzha</p>
+<p class="extra">Famous Palpayasam</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=300&h=200&fit=crop">
+<h3>Boat Jetty</h3>
+<p class="type">Sightseeing</p>
+<p class="location">📍 Town</p>
+<p class="extra">Water Transport</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=300&h=200&fit=crop">
+<h3>Marari Beach</h3>
+<p class="type">Beach</p>
+<p class="location">📍 Mararikulam</p>
+<p class="extra">Peaceful Spot</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=300&h=200&fit=crop">
+<h3>Light House</h3>
+<p class="type">Attraction</p>
+<p class="location">📍 Beach</p>
+<p class="extra">View Point</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=300&h=200&fit=crop">
+<h3>Vembanad Lake</h3>
+<p class="type">Lake</p>
+<p class="location">📍 Alappuzha</p>
+<p class="extra">Scenic Beauty</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=300&h=200&fit=crop">
+<h3>Kuttanad</h3>
+<p class="type">Village</p>
+<p class="location">📍 Alappuzha</p>
+<p class="extra">Rice Fields</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&h=200&fit=crop">
+<h3>Thottappally Beach</h3>
+<p class="type">Beach</p>
+<p class="location">📍 Alappuzha</p>
+<p class="extra">Calm Area</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=300&h=200&fit=crop">
+<h3>Canal View</h3>
+<p class="type">Sightseeing</p>
+<p class="location">📍 Town Area</p>
+<p class="extra">Evening Walk</p>
+</div>
+
+</div>
+
+<!-- MAP -->
+<div class="map">
+<h2>Tourist Locations</h2>
+<iframe src="https://www.google.com/maps?q=Alappuzha tourist places&output=embed"></iframe>
+</div>
+
+<footer>
+<p>© 2026 Alappuzha City Guide | Tourist Places</p>
+</footer>
+
+</body>
+</html>

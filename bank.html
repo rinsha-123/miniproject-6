@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banks & ATMs - Alappuzha</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+}
+
+header{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff7043;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:260px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.type{
+color:#007bff;
+font-weight:bold;
+}
+
+.location{
+color:#555;
+}
+
+.extra{
+font-size:13px;
+color:#777;
+margin-bottom:10px;
+}
+
+.map{
+text-align:center;
+padding:30px;
+background:white;
+}
+
+.map iframe{
+width:80%;
+height:350px;
+border:none;
+border-radius:10px;
+}
+
+footer{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Banks & ATMs</h1>
+<p>Find nearby banking services in Alappuzha</p>
+</header>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="food.html">Food</a>
+<a href="accomodation.html">Accomodation</a>
+<a href="hospital.html">Hospital</a>
+<a href="entertainment.html">Entertainment</a>
+<a href="tourist.html">Tourist</a>
+</nav>
+
+<div class="container">
+
+<!-- Using 4 realistic bank images repeatedly -->
+
+<!-- Image 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565514020179-026b92b2d0c0?w=300&h=200&fit=crop">
+<h3>SBI Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Alappuzha Town</p>
+<p class="extra">ATM Available</p>
+</div>
+
+<!-- Image 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581093588401-22f8fdb3d1b3?w=300&h=200&fit=crop">
+<h3>Federal Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">24/7 ATM</p>
+</div>
+
+<!-- Image 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565372910944-1c4c2c8c0b2c?w=300&h=200&fit=crop">
+<h3>ICICI Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Town Area</p>
+<p class="extra">Digital Services</p>
+</div>
+
+<!-- Image 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581091012184-7c5d2d6c4a52?w=300&h=200&fit=crop">
+<h3>HDFC Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 KSRTC Area</p>
+<p class="extra">ATM Available</p>
+</div>
+
+<!-- Repeat images logically -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565514020179-026b92b2d0c0?w=300&h=200&fit=crop">
+<h3>Canara Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Beach Road</p>
+<p class="extra">24/7 ATM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581093588401-22f8fdb3d1b3?w=300&h=200&fit=crop">
+<h3>Axis Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Town Center</p>
+<p class="extra">Quick Services</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565372910944-1c4c2c8c0b2c?w=300&h=200&fit=crop">
+<h3>Indian Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">ATM Available</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581091012184-7c5d2d6c4a52?w=300&h=200&fit=crop">
+<h3>Union Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Market Area</p>
+<p class="extra">Customer Service</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565514020179-026b92b2d0c0?w=300&h=200&fit=crop">
+<h3>South Indian Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Town Area</p>
+<p class="extra">24/7 ATM</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581093588401-22f8fdb3d1b3?w=300&h=200&fit=crop">
+<h3>Kerala Gramin Bank</h3>
+<p class="type">Bank</p>
+<p class="location">📍 Near Town</p>
+<p class="extra">Basic Banking</p>
+</div>
+
+<!-- ATMs -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565372910944-1c4c2c8c0b2c?w=300&h=200&fit=crop">
+<h3>SBI ATM</h3>
+<p class="type">ATM</p>
+<p class="location">📍 Bus Stand</p>
+<p class="extra">24/7 Access</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581091012184-7c5d2d6c4a52?w=300&h=200&fit=crop">
+<h3>ICICI ATM</h3>
+<p class="type">ATM</p>
+<p class="location">📍 Beach Area</p>
+<p class="extra">Quick Withdrawal</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565514020179-026b92b2d0c0?w=300&h=200&fit=crop">
+<h3>HDFC ATM</h3>
+<p class="type">ATM</p>
+<p class="location">📍 Town Center</p>
+<p class="extra">24/7 Service</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581093588401-22f8fdb3d1b3?w=300&h=200&fit=crop">
+<h3>Axis ATM</h3>
+<p class="type">ATM</p>
+<p class="location">📍 Market Area</p>
+<p class="extra">Easy Access</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565372910944-1c4c2c8c0b2c?w=300&h=200&fit=crop">
+<h3>Federal ATM</h3>
+<p class="type">ATM</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">24/7 Access</p>
+</div>
+
+</div>
+
+<div class="map">
+<h2>Bank & ATM Locations</h2>
+<iframe src="https://www.google.com/maps?q=Alappuzha banks ATM&output=embed"></iframe>
+</div>
+
+<footer>
+<p>© 2026 Alappuzha City Guide | Banks & ATMs</p>
+</footer>
+
+</body>
+</html>

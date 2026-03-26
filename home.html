@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NaviGo - Home</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+}
+
+/* HEADER */
+header{
+background:white;
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+header img{
+width:60px;
+height:60px;
+object-fit:contain;
+}
+
+.logo-text{
+font-size:32px;
+font-weight:bold;
+margin:0;
+}
+
+.navi{
+color:#1e88e5; /* BLUE */
+}
+
+.go{
+color:#43a047; /* GREEN */
+}
+
+/* CATEGORY BOXES */
+.categories{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.box{
+width:220px;
+height:120px;
+background:white;
+border-radius:12px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+font-weight:bold;
+font-size:16px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.3s;
+}
+
+.box:hover{
+transform:scale(1.05);
+background:#e8f5ff;
+}
+
+.icon{
+font-size:28px;
+margin-bottom:8px;
+}
+
+/* CAROUSEL */
+.carousel{
+width:80%;
+margin:30px auto;
+overflow:hidden;
+border-radius:10px;
+}
+
+.slides{
+display:flex;
+width:300%;
+animation:slide 12s infinite;
+}
+
+.slide{
+width:100%;
+position:relative;
+}
+
+.slide img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.text{
+position:absolute;
+bottom:20px;
+left:20px;
+color:white;
+background:rgba(0,0,0,0.6);
+padding:10px;
+border-radius:5px;
+}
+
+@keyframes slide{
+0%{margin-left:0%;}
+33%{margin-left:-100%;}
+66%{margin-left:-200%;}
+100%{margin-left:0%;}
+}
+
+/* WHY NAVIGO */
+.why{
+background:white;
+margin:30px;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.why p{
+color:#555;
+}
+
+/* FEATURED */
+.featured{
+padding:20px;
+}
+
+.featured h2{
+text-align:center;
+}
+
+.scroll{
+display:flex;
+overflow-x:auto;
+gap:15px;
+padding:10px;
+}
+
+.fcard{
+min-width:220px;
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.fcard img{
+width:100%;
+height:140px;
+object-fit:cover;
+}
+
+.fcard p{
+padding:10px;
+text-align:center;
+font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<img src="logo3.jpeg" alt="NaviGo Logo">
+<h1 class="logo-text">
+<span class="navi">Navi</span><span class="go">Go</span>
+</h1>
+</header>
+
+<!-- CATEGORY BOXES -->
+<div class="categories">
+
+<div class="box" onclick="location.href='food.html'">
+<div class="icon">🍔</div>
+Food & Beverages
+</div>
+
+<div class="box" onclick="location.href='accomodation.html'">
+<div class="icon">🏨</div>
+Accommodation
+</div>
+
+<div class="box" onclick="location.href='hospital.html'">
+<div class="icon">🏥</div>
+Hospitals
+</div>
+
+<div class="box" onclick="location.href='entertainment.html'">
+<div class="icon">🎡</div>
+Entertainment
+</div>
+
+<div class="box" onclick="location.href='bank.html'">
+<div class="icon">🏦</div>
+Banks / ATMs
+</div>
+
+<div class="box" onclick="location.href='tourist.html'">
+<div class="icon">🌴</div>
+Tourist Places
+</div>
+
+</div>
+
+<!-- CAROUSEL -->
+<div class="carousel">
+<div class="slides">
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="text">Explore beautiful tourist places in Alappuzha</div>
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e">
+<div class="text">Find budget-friendly accommodation easily</div>
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+<div class="text">Access food, hospitals, banks & more in one place</div>
+</div>
+
+</div>
+</div>
+
+<!-- WHY NAVIGO -->
+<div class="why">
+<h2>Why NaviGo?</h2>
+<p>
+NaviGo is designed as a comprehensive and user-friendly digital city guide that simplifies the way people explore and navigate Alappuzha. In today’s fast-paced world, finding reliable information about essential services such as food, accommodation, hospitals, banks, entertainment, and tourist attractions can be time-consuming and confusing. NaviGo solves this problem by bringing all these services together on a single, easy-to-use platform.</p>
+<p>The platform is especially useful for both new residents and tourists, helping them quickly locate nearby facilities without the need to search multiple sources. With clearly organized categories, interactive design, and quick navigation, users can access accurate and relevant information within seconds. Whether someone is looking for a budget-friendly stay, a nearby hospital in an emergency, or popular tourist destinations, NaviGo ensures a smooth and efficient experience.</p>
+<p>Overall, NaviGo acts as a smart companion for city navigation, improving accessibility, saving time, and offering a seamless experience for anyone exploring Alappuzha. It bridges the gap between users and essential services, making everyday navigation simpler, faster, and more reliable.</p></div>
+
+
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 NaviGo | Your Guide to Alappuzha</p>
+</footer>
+
+</body>
+</html>

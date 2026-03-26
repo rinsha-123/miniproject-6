@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Bites Cafe - Alappuzha</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f9fafb;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: bold;
+            color: #111827;
+            margin-bottom: 0.5rem;
+        }
+
+        .rating-info {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #374151;
+        }
+
+        .star {
+            color: #fbbf24;
+        }
+
+        .rating-number {
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 1024px) {
+            .grid {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .image-gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .section {
+            background-color: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #111827;
+            margin-bottom: 1rem;
+        }
+
+        .about-text {
+            color: #374151;
+            margin-bottom: 1rem;
+        }
+
+        .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            color: #374151;
+        }
+
+        .check-icon {
+            color: #059669;
+            margin-top: 0.125rem;
+        }
+
+        .location-address {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .map-icon {
+            color: #dc2626;
+            margin-top: 0.25rem;
+        }
+
+        .map-container {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+            margin-bottom: 1rem;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: background-color 0.3s;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-secondary {
+            background-color: #f3f4f6;
+            color: #374151;
+        }
+
+        .btn-secondary:hover {
+            background-color: #e5e7eb;
+        }
+
+        .review {
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .review:last-child {
+            border-bottom: none;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: #111827;
+        }
+
+        .review-stars {
+            display: flex;
+            gap: 0.25rem;
+            margin-top: 0.25rem;
+        }
+
+        .review-date {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .review-comment {
+            color: #374151;
+        }
+
+        .review-form {
+            margin-top: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .form-textarea {
+            resize: vertical;
+        }
+
+        .rating-selector {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .sidebar {
+            position: sticky;
+            top: 2rem;
+            background-color: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+        }
+
+        .hours-header {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hours-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+
+        .hours-item:last-child {
+            border-bottom: none;
+        }
+
+        .hours-day {
+            font-weight: 500;
+            color: #374151;
+        }
+
+        .hours-time {
+            color: #6b7280;
+        }
+
+        .open-badge {
+            margin-top: 1.5rem;
+            padding: 1rem;
+            background-color: #d1fae5;
+            border-radius: 0.5rem;
+            text-align: center;
+        }
+
+        .open-badge-title {
+            color: #065f46;
+            font-weight: 600;
+        }
+
+        .open-badge-subtitle {
+            color: #047857;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Menu styles */
+        .menu-categories {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .menu-category h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #111827;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #2563eb;
+        }
+
+        .menu-items {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 0.75rem;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            transition: box-shadow 0.3s;
+        }
+
+        .menu-item:hover {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .menu-item-info {
+            flex: 1;
+        }
+
+        .menu-item-name {
+            font-weight: 600;
+            color: #111827;
+            margin-bottom: 0.25rem;
+        }
+
+        .menu-item-desc {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .menu-item-price {
+            font-weight: 600;
+            color: #2563eb;
+            white-space: nowrap;
+            margin-left: 1rem;
+        }
+
+        .veg-badge, .non-veg-badge {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid;
+            border-radius: 2px;
+            position: relative;
+            margin-right: 0.5rem;
+        }
+
+        .veg-badge {
+            border-color: #059669;
+        }
+
+        .veg-badge::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #059669;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .non-veg-badge {
+            border-color: #dc2626;
+        }
+
+        .non-veg-badge::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-left: 4px solid transparent;
+            border-right: 4px solid transparent;
+            border-bottom: 7px solid #dc2626;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Draggable hours card */
+        .sidebar.draggable {
+            cursor: move;
+            position: fixed;
+            z-index: 1000;
+            max-width: 350px;
+        }
+
+        .sidebar.dragging {
+            opacity: 0.8;
+        }
+
+        .drag-handle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.5rem;
+            background-color: #f3f4f6;
+            border-radius: 0.5rem 0.5rem 0 0;
+            cursor: move;
+            margin: -1.5rem -1.5rem 1rem -1.5rem;
+        }
+
+        .drag-handle span {
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Street Bites Cafe</h1>
+            <div class="rating-info">
+                <span class="star">⭐</span>
+                <span class="rating-number">4.1</span>
+                <span style="color: #6b7280;">(521 reviews)</span>
+                <span style="color: #d1d5db;">•</span>
+                <span>Indian, Asian</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <!-- Main Content -->
+            <div class="main-content">
+                <!-- Image Gallery -->
+                <div class="image-gallery">
+                      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814">
+</div>
+                <!-- About Section -->
+                <section class="section">
+                    <h2>About</h2>
+                    <p class="about-text">
+                        Street Bites Cafe is a popular dining spot in Alappuzha known for its delicious street food, diverse menu, and friendly atmosphere.
+                    </p>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <span class="check-icon">✔</span>
+                            <span>Vegetarian friendly, Halal</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="check-icon">✔</span>
+                            <span>Lunch & Dinner</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="check-icon">✔</span>
+                            <span>Delivery, Takeaway, Dine-in</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Menu Section -->
+                <section class="section">
+                    <h2>Menu</h2>
+                    <div class="menu-categories">
+                        <!-- Kerala Specials -->
+                        <div class="menu-category">
+                            <h3>Kerala Specials</h3>
+                            <div class="menu-items">
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="veg-badge"></span>
+                                            Kerala Meals
+                                        </div>
+                                        <div class="menu-item-desc">Traditional Kerala thali with rice, sambar, avial, thoran, and papadam</div>
+                                    </div>
+                                    <div class="menu-item-price">₹180</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Fish Curry Meals
+                                        </div>
+                                        <div class="menu-item-desc">Kerala style fish curry with rice and traditional sides</div>
+                                    </div>
+                                    <div class="menu-item-price">₹250</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Karimeen Pollichathu
+                                        </div>
+                                        <div class="menu-item-desc">Pearl spot fish marinated and grilled in banana leaf</div>
+                                    </div>
+                                    <div class="menu-item-price">₹380</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Biryanis -->
+                        <div class="menu-category">
+                            <h3>Biryanis</h3>
+                            <div class="menu-items">
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Thaff Special Chicken Biryani
+                                        </div>
+                                        <div class="menu-item-desc">Fragrant basmati rice with tender chicken pieces and aromatic spices</div>
+                                    </div>
+                                    <div class="menu-item-price">₹220</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Mutton Biryani
+                                        </div>
+                                        <div class="menu-item-desc">Slow-cooked mutton with authentic Malabar spices</div>
+                                    </div>
+                                    <div class="menu-item-price">₹280</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="veg-badge"></span>
+                                            Vegetable Biryani
+                                        </div>
+                                        <div class="menu-item-desc">Mixed vegetables cooked with basmati rice and spices</div>
+                                    </div>
+                                    <div class="menu-item-price">₹160</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seafood -->
+                        <div class="menu-category">
+                            <h3>Seafood</h3>
+                            <div class="menu-items">
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Prawns Fry
+                                        </div>
+                                        <div class="menu-item-desc">Crispy fried prawns with Kerala masala</div>
+                                    </div>
+                                    <div class="menu-item-price">₹320</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Fish Moilee
+                                        </div>
+                                        <div class="menu-item-desc">Fish cooked in coconut milk with curry leaves</div>
+                                    </div>
+                                    <div class="menu-item-price">₹280</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="non-veg-badge"></span>
+                                            Crab Roast
+                                        </div>
+                                        <div class="menu-item-desc">Fresh crab roasted with spicy masala</div>
+                                    </div>
+                                    <div class="menu-item-price">₹450</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vegetarian -->
+                        <div class="menu-category">
+                            <h3>Vegetarian</h3>
+                            <div class="menu-items">
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="veg-badge"></span>
+                                            Paneer Butter Masala
+                                        </div>
+                                        <div class="menu-item-desc">Cottage cheese in creamy tomato gravy</div>
+                                    </div>
+                                    <div class="menu-item-price">₹180</div>
+                                </div>
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-name">
+                                            <span class="veg-badge"></span>
+                                            Vegetable Korma
+                                        </div>
+                                        <div class="menu-item-desc">Mixed vegetables in coconut and cashew gravy</div>
+                                    </div>
+                                    <div class="menu-item-price">₹150</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Location Section -->
+                <section class="section">
+                    <h2>Location</h2>
+                    <div class="location-address">
+    <span class="map-icon">📍</span>
+    <p>Near Beach Road, Alappuzha</p>
+</div>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3934.5189786883896!2d76.3388!3d9.4981!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMjknNTMuMiJOIDc2wrAyMCcxOS43IkU!5e0!3m2!1sen!2sin!4v1234567890123"
+                            width="100%"
+                            height="300"
+                            style="border:0;"
+                            allowfullscreen
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Restaurant Location">
+                        </iframe>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="btn btn-primary" onclick="getDirections()">
+                            <span>🧭</span>
+                            Get Directions
+                        </button>
+                        <button class="btn btn-secondary" onclick="callRestaurant()">
+                            <span>📞</span>
+                            Call Now
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Reviews Section -->
+                <section class="section">
+                    <h2>Reviews</h2>
+                    <div id="reviews-container"></div>
+
+                    <div style="margin-top: 1.5rem;">
+                        <button class="btn btn-secondary" onclick="toggleReviewForm()">
+                            <span>⭐</span>
+                            Add a Review
+                        </button>
+
+                        <form id="review-form" class="review-form hidden" onsubmit="submitReview(event, 'Street Bite')">
+                            <div class="form-group">
+                                <input type="text" id="review-name" class="form-input" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <div class="rating-selector">
+                                    <span class="star">⭐</span>
+                                    <select id="review-rating" class="form-select">
+                                        <option value="5">5 stars</option>
+                                        <option value="4">4 stars</option>
+                                        <option value="3">3 stars</option>
+                                        <option value="2">2 stars</option>
+                                        <option value="1">1 star</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="review-comment" class="form-textarea" rows="4" placeholder="Your Review" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit Review</button>
+                        </form>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar" id="hours-card">
+                <div class="drag-handle" id="drag-handle">
+                    <span>⋮⋮ Drag to move</span>
+                </div>
+                <div class="hours-header">
+                    <span>🕐</span>
+                    <h2 style="margin: 0;">Hours</h2>
+                </div>
+                <div class="hours-list">
+
+  <div class="hours-item"><span>Sunday</span><span>11:00 AM - 10:30 PM</span></div>
+  <div class="hours-item"><span>Monday</span><span>11:00 AM - 10:30 PM</span></div>
+  <div class="hours-item"><span>Tuesday</span><span>11:00 AM - 10:30 PM</span></div>
+  <div class="hours-item"><span>Wednesday</span><span>11:00 AM - 10:30 PM</span></div>
+  <div class="hours-item"><span>Thursday</span><span>11:00 AM - 10:30 PM</span></div>
+  <div class="hours-item"><span>Friday</span><span>11:00 AM - 10:30 PM</span></div>
+  <div class="hours-item"><span>Saturday</span><span>11:00 AM - 10:30 PM</span></div>
+                </div>
+                <div class="open-badge" id="open-status">
+    <p class="open-badge-title" id="status-text"></p>
+    <p class="open-badge-subtitle" id="status-time"></p>
+</div>
+            </aside>
+        </div>
+    </div>
+
+    <script>
+        // Initial reviews data
+        let reviews = [
+            {
+                id: 1,
+                name: "Rajesh Kumar",
+                rating: 5,
+                date: "2 weeks ago",
+                comment: "Amazing Kerala style meals! The seafood is incredibly fresh and the service is excellent. Highly recommended for families."
+            },
+            {
+                id: 2,
+                name: "Priya Menon",
+                rating: 4,
+                date: "1 month ago",
+                comment: "Great atmosphere and delicious food. The biryani was perfectly cooked. Will definitely visit again!"
+            },
+            {
+                id: 3,
+                name: "Mohammed Ali",
+                rating: 5,
+                date: "1 month ago",
+                comment: "Perfect place for authentic Indian and Asian cuisine. Halal certified which is great. The staff is very friendly."
+            },
+            {
+                id: 4,
+                name: "Sarah Thomas",
+                rating: 4,
+                date: "2 months ago",
+                comment: "Good vegetarian options available. The ambience is nice and the portions are generous."
+            }
+        ];
+
+        // Render reviews
+        function renderReviews() {
+            const container = document.getElementById('reviews-container');
+            container.innerHTML = reviews.map(review => `
+                <div class="review">
+                    <div class="review-header">
+                        <div>
+                            <h3 class="review-author">${review.name}</h3>
+                            <div class="review-stars">
+                                ${generateStars(review.rating)}
+                            </div>
+                        </div>
+                        <span class="review-date">${review.date}</span>
+                    </div>
+                    <p class="review-comment">${review.comment}</p>
+                </div>
+            `).join('');
+        }
+
+        // Generate star rating HTML
+        function generateStars(rating) {
+            let stars = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= rating) {
+                    stars += '<span class="star">⭐</span>';
+                } else {
+                    stars += '<span style="color: #d1d5db;">⭐</span>';
+                }
+            }
+            return stars;
+        }
+
+        // Toggle review form
+        function toggleReviewForm() {
+            const form = document.getElementById('review-form');
+            form.classList.toggle('hidden');
+        }
+
+        // Submit review
+        function submitReview(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('review-name').value;
+            const rating = parseInt(document.getElementById('review-rating').value);
+            const comment = document.getElementById('review-comment').value;
+
+            const newReview = {
+                id: reviews.length + 1,
+                name: name,
+                rating: rating,
+                date: "Just now",
+                comment: comment
+            };
+
+            reviews.unshift(newReview);
+            renderReviews();
+
+            // Reset form
+            document.getElementById('review-name').value = '';
+            document.getElementById('review-rating').value = '5';
+            document.getElementById('review-comment').value = '';
+            toggleReviewForm();
+        }
+
+        // Get directions
+        function getDirections() {
+            window.open('https://www.google.com/maps/dir/?api=1&destination=9.4981,76.3388', '_blank');
+        }
+
+        // Call restaurant
+        function callRestaurant() {
+            alert('Call: +91-XXX-XXX-XXXX\n\nReplace this with actual phone number functionality.');
+        }
+
+        // Initial render
+        renderReviews();
+
+        // Draggable hours card
+        const hoursCard = document.getElementById('hours-card');
+        const dragHandle = document.getElementById('drag-handle');
+
+        let isDragging = false;
+        let offsetX, offsetY;
+
+        dragHandle.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            offsetX = e.clientX - hoursCard.offsetLeft;
+            offsetY = e.clientY - hoursCard.offsetTop;
+            hoursCard.classList.add('dragging');
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            if (isDragging) {
+                hoursCard.classList.add('draggable');
+                hoursCard.style.left = `${e.clientX - offsetX}px`;
+                hoursCard.style.top = `${e.clientY - offsetY}px`;
+            }
+        });
+
+        document.addEventListener('mouseup', () => {
+            if (isDragging) {
+                hoursCard.classList.remove('dragging');
+                hoursCard.classList.remove('draggable');
+                isDragging = false;
+            }
+        });
+        function checkOpenStatus() {
+  const now = new Date();
+  const time = now.getHours()*60 + now.getMinutes();
+
+  const open = 11*60;
+  const close = 22*60 + 30;
+
+  const text = document.getElementById("status-text");
+  const timeText = document.getElementById("status-time");
+  const box = document.getElementById("open-status");
+
+  if(time >= open && time <= close){
+    text.innerText = "Open Now";
+    timeText.innerText = "Closes 10:30 PM";
+    box.style.background = "#d1fae5";
+  } else {
+    text.innerText = "Closed Now";
+    timeText.innerText = "Opens 11:00 AM";
+    box.style.background = "#fee2e2";
+  }
+}
+
+checkOpenStatus();
+    </script>
+<script src="../backend/frontend-integration.js"></script>
+</body>
+</html>

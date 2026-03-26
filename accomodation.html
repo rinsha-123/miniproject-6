@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accommodation - Alappuzha</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+}
+
+header{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff7043;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:260px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px 0 5px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}
+
+.location{
+color:#555;
+}
+
+.extra{
+font-size:13px;
+color:#777;
+margin-bottom:10px;
+}
+
+.map{
+text-align:center;
+padding:30px;
+background:white;
+}
+
+.map iframe{
+width:80%;
+height:350px;
+border-radius:10px;
+border:none;
+}
+
+footer{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Accommodation</h1>
+<p>Affordable stays for new residents</p>
+</header>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="food.html">Food</a>
+<a href="hospital.html">Hospitals</a>
+<a href="entertainment.html">Entertainment</a>
+<a href="bank.html">Banks/ATMs</a>
+<a href="tourist.html">Tourist</a>
+</nav>
+
+<div class="container">
+
+<!-- Monthly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+<h3>Green PG Hostel</h3>
+<p class="price">₹3000 / month</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">Students • Shared Rooms</p>
+</div>
+
+<!-- Night -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267">
+<h3>Friends Hostel</h3>
+<p class="price">₹400 - ₹700 / night</p>
+<p class="location">📍 Railway Station</p>
+<p class="extra">Dormitory</p>
+</div>
+
+<!-- Monthly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+<h3>City PG Stay</h3>
+<p class="price">₹4000 / month</p>
+<p class="location">📍 Town Area</p>
+<p class="extra">Basic Facilities</p>
+</div>
+
+<!-- Night -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0">
+<h3>Budget Inn</h3>
+<p class="price">₹500 - ₹900 / night</p>
+<p class="location">📍 KSRTC Area</p>
+<p class="extra">Low Cost Rooms</p>
+</div>
+
+<!-- Monthly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+<h3>Beach Side PG</h3>
+<p class="price">₹5000 / month</p>
+<p class="location">📍 Beach Area</p>
+<p class="extra">Calm Area</p>
+</div>
+
+<!-- Night -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c">
+<h3>City Comfort Stay</h3>
+<p class="price">₹600 - ₹1000 / night</p>
+<p class="location">📍 Bus Stand</p>
+<p class="extra">Daily Use</p>
+</div>
+
+<!-- Monthly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa">
+<h3>Sea Breeze PG</h3>
+<p class="price">₹4800 / month</p>
+<p class="location">📍 Beach Side</p>
+<p class="extra">Cool Environment</p>
+</div>
+
+<!-- Night -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560448075-bb485b067938">
+<h3>Sunrise Rooms</h3>
+<p class="price">₹500 - ₹900 / night</p>
+<p class="location">📍 Near Beach</p>
+<p class="extra">Budget Stay</p>
+</div>
+
+<!-- Monthly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+<h3>Happy Stay PG</h3>
+<p class="price">₹4600 / month</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">Affordable</p>
+</div>
+
+<!-- Night -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7">
+<h3>Backwater Stay</h3>
+<p class="price">₹800 - ₹1300 / night</p>
+<p class="location">📍 Lake Area</p>
+<p class="extra">Scenic</p>
+</div>
+
+<!-- Monthly -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+<h3>Palm Residency PG</h3>
+<p class="price">₹5000 / month</p>
+<p class="location">📍 Finishing Point</p>
+<p class="extra">Basic AC Rooms</p>
+</div>
+
+<!-- NEW 1 (Night) -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688">
+<h3>Comfort Nest Rooms</h3>
+<p class="price">₹600 - ₹1000 / night</p>
+<p class="location">📍 Town Center</p>
+<p class="extra">Short Stay</p>
+</div>
+
+<!-- NEW 2 (Monthly) -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858">
+<h3>Home Stay PG</h3>
+<p class="price">₹4700 / month</p>
+<p class="location">📍 Residential Area</p>
+<p class="extra">Family Environment</p>
+</div>
+
+<!-- NEW (Night) -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d">
+<h3>Lake Side Rooms</h3>
+<p class="price">₹700 - ₹1200 / night</p>
+<p class="location">📍 Near Backwaters</p>
+<p class="extra">Peaceful Stay</p>
+</div>
+
+<!-- NEW (Monthly) -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693314120-0d443867891c">
+<h3>Student Comfort PG</h3>
+<p class="price">₹4200 / month</p>
+<p class="location">📍 Near College Area</p>
+<p class="extra">Students Friendly • WiFi</p>
+</div>
+</div>
+
+<!-- MAP -->
+<div class="map">
+<h2>Accommodation Locations</h2>
+<iframe src="https://www.google.com/maps?q=Alappuzha&output=embed"></iframe>
+</div>
+
+<footer>
+<p>© 2026 Alappuzha City Guide | Accommodation</p>
+</footer>
+
+</body>
+</html>

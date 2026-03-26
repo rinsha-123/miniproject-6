@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospitals - Alappuzha</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+}
+
+header{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff7043;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:260px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.type{
+color:#007bff;
+font-weight:bold;
+}
+
+.location{
+color:#555;
+}
+
+.extra{
+font-size:13px;
+color:#777;
+margin-bottom:10px;
+}
+
+.map{
+text-align:center;
+padding:30px;
+background:white;
+}
+
+.map iframe{
+width:80%;
+height:350px;
+border:none;
+border-radius:10px;
+}
+
+footer{
+background: linear-gradient(90deg, #1e88e5, #43a047);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Hospitals</h1>
+<p>Hospitals near Alappuzha Town</p>
+</header>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="food.html">Food</a>
+<a href="accomodation.html">Accomodation</a>
+<a href="entertainment.html">Entertainment</a>
+<a href="bank.html">Banks/ATMs</a>
+<a href="tourist.html">Tourist</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=300&h=200&fit=crop">
+<h3>Alappuzha General Hospital</h3>
+<p class="type">Government</p>
+<p class="location">📍 Alappuzha Town</p>
+<p class="extra">24/7 Emergency</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576765607924-3d1a0a10b90c?w=300&h=200&fit=crop">
+<h3>VSM Hospital</h3>
+<p class="type">Multi-speciality</p>
+<p class="location">📍 Iron Bridge</p>
+<p class="extra">24/7 Service</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580281657527-47c7b4b0d8c6?w=300&h=200&fit=crop">
+<h3>TD Medical College Hospital</h3>
+<p class="type">Government</p>
+<p class="location">📍 Vandanam</p>
+<p class="extra">24/7 Emergency</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=300&h=200&fit=crop">
+<h3>Aiswarya Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 Thathampally</p>
+<p class="extra">Family Care</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=300&h=200&fit=crop">
+<h3>Sanjoe Hospital</h3>
+<p class="type">Multi-speciality</p>
+<p class="location">📍 Pazhaveedu</p>
+<p class="extra">24/7 Service</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=300&h=200&fit=crop">
+<h3>Holy Family Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 Beach Road</p>
+<p class="extra">General Care</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?w=300&h=200&fit=crop">
+<h3>Prasanthi Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 Mullakkal</p>
+<p class="extra">24/7 Service</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=300&h=200&fit=crop">
+<h3>Carewell Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 Town Area</p>
+<p class="extra">Affordable Care</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c70?w=300&h=200&fit=crop">
+<h3>City Hospital</h3>
+<p class="type">General</p>
+<p class="location">📍 Alappuzha Town</p>
+<p class="extra">Basic Treatment</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c71?w=300&h=200&fit=crop">
+<h3>Medicare Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 KSRTC Area</p>
+<p class="extra">Emergency Available</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c72?w=300&h=200&fit=crop">
+<h3>Lakeside Hospital</h3>
+<p class="type">Multi-speciality</p>
+<p class="location">📍 Punnamada</p>
+<p class="extra">Specialist Doctors</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c73?w=300&h=200&fit=crop">
+<h3>Sunrise Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 Beach Road</p>
+<p class="extra">24/7 Service</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c74?w=300&h=200&fit=crop">
+<h3>Shifa Hospital</h3>
+<p class="type">Private</p>
+<p class="location">📍 Thondankulangara</p>
+<p class="extra">Emergency Care</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c75?w=300&h=200&fit=crop">
+<h3>Rajiv Clinic</h3>
+<p class="type">Clinic</p>
+<p class="location">📍 Mullakkal Street</p>
+<p class="extra">Basic Treatment</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e0a4c6c76?w=300&h=200&fit=crop">
+<h3>People’s Hospital</h3>
+<p class="type">General</p>
+<p class="location">📍 Town Center</p>
+<p class="extra">Affordable Service</p>
+</div>
+
+</div>
+
+<div class="map">
+<h2>Hospital Locations</h2>
+<iframe src="https://www.google.com/maps?q=Alappuzha hospitals&output=embed"></iframe>
+</div>
+
+<footer>
+<p>© 2026 Alappuzha City Guide | Hospitals</p>
+</footer>
+
+</body>
+</html>
